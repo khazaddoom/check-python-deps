@@ -1,2 +1,2 @@
-urllib3==2.8.1
 requests==2.33.0
+sap-ai-sdk-gen==5.4.2
